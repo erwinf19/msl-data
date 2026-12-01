@@ -532,6 +532,31 @@
       "borrowedPlayerIdsB": [],
       "locked": true,
       "lockedAt": "2026-11-26T09:49:10.707Z"
+    },
+        {
+      "id": "m24",
+      "teamA": "Warmadewa",
+      "teamB": "Sadewa",
+      "playerIdsA": [
+        4,
+        22,
+        32,
+        35,
+        42
+      ],
+      "playerIdsB": [
+        0,
+        11,
+        17,
+        25,
+        44
+      ],
+      "borrowedPlayerIdsA": [
+        42
+      ],
+      "borrowedPlayerIdsB": [],
+      "locked": true,
+      "lockedAt": "2026-12-01T05:05:19.071Z"
     }
   ]
 }
