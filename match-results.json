@@ -191,7 +191,7 @@
       "date": "2026-12-02",
       "teamA": "Warmadewa",
       "teamB": "Sadewa",
-      "score": null
+      "score": [0,2]
     },
     {
       "id": "m25",
