@@ -183,7 +183,7 @@
       "date": "2026-12-01",
       "teamA": "Batavia",
       "teamB": "Gajah Mada",
-      "score": null
+      "score": [0,2]
     },
     {
       "id": "m24",
