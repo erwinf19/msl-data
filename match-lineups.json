@@ -582,6 +582,31 @@
       "borrowedPlayerIdsB": [],
       "locked": true,
       "lockedAt": "2026-12-01T05:05:19.071Z"
+    },
+       {
+      "id": "m25",
+      "teamA": "Airlangga",
+      "teamB": "Kalingga",
+      "playerIdsA": [
+        1,
+        13,
+        34,
+        33,
+        3
+      ],
+      "playerIdsB": [
+        10,
+        23,
+        24,
+        37,
+        45
+      ],
+      "borrowedPlayerIdsA": [
+        3
+      ],
+      "borrowedPlayerIdsB": [],
+      "locked": true,
+      "lockedAt": "2026-12-03T09:49:39.620Z"
     }
   ]
 }
