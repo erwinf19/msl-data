@@ -607,6 +607,32 @@
       "borrowedPlayerIdsB": [],
       "locked": true,
       "lockedAt": "2026-12-03T09:49:39.620Z"
+    },
+     {
+      "id": "m26",
+      "teamA": "Samudera",
+      "teamB": "Gajah Mada",
+      "playerIdsA": [
+        7,
+        31,
+        30,
+        2,
+        42
+      ],
+      "playerIdsB": [
+        3,
+        8,
+        19,
+        26,
+        41
+      ],
+      "borrowedPlayerIdsA": [
+        2,
+        42
+      ],
+      "borrowedPlayerIdsB": [],
+      "locked": true,
+      "lockedAt": "2026-12-08T09:48:59.040Z"
     }
   ]
 }
