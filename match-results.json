@@ -207,7 +207,7 @@
       "date": "2026-12-08",
       "teamA": "Samudera",
       "teamB": "Gajah Mada",
-      "score": null
+      "score": [1,2]
     },
     {
       "id": "m27",
