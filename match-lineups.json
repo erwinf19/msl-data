@@ -633,6 +633,35 @@
       "borrowedPlayerIdsB": [],
       "locked": true,
       "lockedAt": "2026-12-08T09:48:59.040Z"
+    },
+        {
+      "id": "m27",
+      "teamA": "Padjadjaran",
+      "teamB": "Sadewa",
+      "playerIdsA": [
+        9,
+        18,
+        26,
+        5,
+        41
+      ],
+      "playerIdsB": [
+        0,
+        17,
+        25,
+        39,
+        7
+      ],
+      "borrowedPlayerIdsA": [
+        5,
+        41,
+        26
+      ],
+      "borrowedPlayerIdsB": [
+        7
+      ],
+      "locked": true,
+      "lockedAt": "2026-12-09T09:49:34.451Z"
     }
   ]
 }
