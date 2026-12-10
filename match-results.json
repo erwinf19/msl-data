@@ -223,7 +223,7 @@
       "date": "2026-12-10",
       "teamA": "Batavia",
       "teamB": "Warmadewa",
-      "score": null
+      "score": [0,2]
     }
   ]
 }
