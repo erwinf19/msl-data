@@ -662,6 +662,37 @@
       ],
       "locked": true,
       "lockedAt": "2026-12-09T09:49:34.451Z"
+    },
+    {
+      "id": "m28",
+      "teamA": "Batavia",
+      "teamB": "Warmadewa",
+      "playerIdsA": [
+        5,
+        20,
+        0,
+        25,
+        39
+      ],
+      "playerIdsB": [
+        4,
+        35,
+        2,
+        8,
+        26
+      ],
+      "borrowedPlayerIdsA": [
+        0,
+        25,
+        39
+      ],
+      "borrowedPlayerIdsB": [
+        2,
+        8,
+        26
+      ],
+      "locked": true,
+      "lockedAt": "2026-12-10T09:54:59.100Z"
     }
   ]
 }
